@@ -1,0 +1,1 @@
+print ("Disha is an idiot")
